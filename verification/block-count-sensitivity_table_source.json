@@ -1,0 +1,40 @@
+{
+  "headers": [
+    "Blocks",
+    "Items / block",
+    "Item coverage",
+    "Block coverage [95% MC CI]",
+    "Block width",
+    "93\u201397% rule"
+  ],
+  "rows": [
+    [
+      "2",
+      "100",
+      "49.60%",
+      "90.55% [90.29, 90.81]",
+      "69.16",
+      "Fail"
+    ],
+    [
+      "5",
+      "40",
+      "69.51%",
+      "93.85% [93.63, 94.05]",
+      "24.42",
+      "Pass"
+    ],
+    [
+      "10",
+      "20",
+      "81.05%",
+      "94.50% [94.30, 94.70]",
+      "16.85",
+      "Pass"
+    ]
+  ],
+  "title": "200 questions: fewer blocks limit the remedy",
+  "subtitle": "50,000 synthetic tests per design; same saved equal-topic target",
+  "footnote": "Pass requires the entire coverage CI within 93\u201397%. Width is in percentage points.",
+  "width": 1200
+}

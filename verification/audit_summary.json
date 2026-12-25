@@ -1,0 +1,10 @@
+{
+  "checked_occurrences": 265,
+  "numeric_mismatches": 0,
+  "numeric_fixes": 0,
+  "evidence_entries": 141,
+  "historical_binomial_ci_recomputed": [
+    0.6194261599692411,
+    0.6395669198158129
+  ]
+}

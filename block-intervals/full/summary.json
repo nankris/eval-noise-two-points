@@ -1,0 +1,63 @@
+{
+  "target": 0.8414269269510897,
+  "source_items": 4000,
+  "seed": 104729,
+  "simulated_tests_per_arm": 50000,
+  "arms": {
+    "10": {
+      "questions": 200,
+      "blocks": 10,
+      "score_sd_pp": 3.8131909608103904,
+      "methods": {
+        "item_wilson": {
+          "coverage": 0.8068,
+          "coverage_mc_95ci": [
+            0.8033158976963445,
+            0.81023696354264
+          ],
+          "mean_width_pp": 10.001596149783905,
+          "decision": "unsupported"
+        },
+        "block_t": {
+          "coverage": 0.94562,
+          "coverage_mc_95ci": [
+            0.9435978925191052,
+            0.9475736395060458
+          ],
+          "mean_width_pp": 16.85455237800913,
+          "decision": "supported"
+        }
+      }
+    },
+    "40": {
+      "questions": 800,
+      "blocks": 40,
+      "score_sd_pp": 1.901753834189093,
+      "methods": {
+        "item_wilson": {
+          "coverage": 0.82146,
+          "coverage_mc_95ci": [
+            0.8180785533251875,
+            0.8247920554553991
+          ],
+          "mean_width_pp": 5.047252609986711,
+          "decision": "unsupported"
+        },
+        "block_t": {
+          "coverage": 0.94978,
+          "coverage_mc_95ci": [
+            0.9478308951066157,
+            0.9516599977488944
+          ],
+          "mean_width_pp": 7.6716106431188456,
+          "decision": "supported"
+        }
+      }
+    }
+  },
+  "input_sha256": "ad69e03139cda939b756e2bd0f8dc444dad068589a687ca34edffc4c3d4e6ad3",
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "seconds": 1.062780781998299,
+  "peak_rss_mib": 157.46875
+}

@@ -1,0 +1,31 @@
+{
+  "headers": [
+    "200-item test design",
+    "Exact SD",
+    "Simulated SD",
+    "95% interval coverage"
+  ],
+  "rows": [
+    [
+      "Independent items",
+      "2.58 points",
+      "2.59 points",
+      "94.8%"
+    ],
+    [
+      "50 items per topic",
+      "2.50 points",
+      "2.51 points",
+      "95.3%"
+    ],
+    [
+      "10 topic blocks \u00d7 20 items",
+      "3.81 points",
+      "3.84 points",
+      "80.3%"
+    ]
+  ],
+  "title": "Same answers, different sampling designs",
+  "subtitle": "20,000 simulated tests per design; 4,000 saved article predictions",
+  "footnote": "Coverage: ordinary Wilson interval versus the equal-topic finite-pool target. Topic blocks are deliberately constructed."
+}

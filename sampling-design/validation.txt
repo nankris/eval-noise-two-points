@@ -1,0 +1,4 @@
+Historical prediction hashes unchanged; input ID/label/correctness assertions passed during execution.
+All six simulated SDs agree with independent analytic variances within 3%; raw draw counts and bounds checked.
+Paired multinomial raw outputs have the required item totals.
+Subtitle length, rendered table, image references, resolved values, sign-off and review length checked.

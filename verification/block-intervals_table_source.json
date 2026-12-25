@@ -1,0 +1,43 @@
+{
+  "headers": [
+    "Questions",
+    "Blocks",
+    "Interval",
+    "Coverage (95% MC interval)",
+    "Mean width"
+  ],
+  "rows": [
+    [
+      "200",
+      "10",
+      "Item Wilson",
+      "80.68% (80.33\u201381.02)",
+      "10.00 points"
+    ],
+    [
+      "200",
+      "10",
+      "Block Student-t",
+      "94.56% (94.36\u201394.76)",
+      "16.85 points"
+    ],
+    [
+      "800",
+      "40",
+      "Item Wilson",
+      "82.15% (81.81\u201382.48)",
+      "5.05 points"
+    ],
+    [
+      "800",
+      "40",
+      "Block Student-t",
+      "94.98% (94.78\u201395.17)",
+      "7.67 points"
+    ]
+  ],
+  "title": "Count the independent blocks",
+  "subtitle": "50,000 synthetic tests per size; 20 articles per topic block",
+  "footnote": "Coverage targets the saved pool\u2019s equal-topic average. MC intervals describe simulation error, not population uncertainty.",
+  "width": 1100
+}

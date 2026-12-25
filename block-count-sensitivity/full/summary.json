@@ -1,0 +1,91 @@
+{
+  "target": 0.8414269269510897,
+  "source_items": 4000,
+  "seed": 20261026,
+  "simulated_tests_per_arm": 50000,
+  "arms": {
+    "2": {
+      "questions": 200,
+      "blocks": 2,
+      "block_size": 100,
+      "score_sd_pp": 6.9303095535271835,
+      "methods": {
+        "item_wilson": {
+          "coverage": 0.496,
+          "coverage_mc_95ci": [
+            0.49161800316646487,
+            0.5003826114197282
+          ],
+          "mean_width_pp": 9.711990193335186,
+          "decision": "unsupported"
+        },
+        "block_t": {
+          "coverage": 0.90554,
+          "coverage_mc_95ci": [
+            0.902945209639248,
+            0.9080724805395585
+          ],
+          "mean_width_pp": 69.15804751108942,
+          "decision": "unsupported"
+        }
+      }
+    },
+    "5": {
+      "questions": 200,
+      "blocks": 5,
+      "block_size": 40,
+      "score_sd_pp": 4.797059824023368,
+      "methods": {
+        "item_wilson": {
+          "coverage": 0.69512,
+          "coverage_mc_95ci": [
+            0.6910700081616806,
+            0.6991400123238168
+          ],
+          "mean_width_pp": 9.939222786021105,
+          "decision": "unsupported"
+        },
+        "block_t": {
+          "coverage": 0.93846,
+          "coverage_mc_95ci": [
+            0.9363196846385744,
+            0.9405329474958621
+          ],
+          "mean_width_pp": 24.420153781420122,
+          "decision": "supported"
+        }
+      }
+    },
+    "10": {
+      "questions": 200,
+      "blocks": 10,
+      "block_size": 20,
+      "score_sd_pp": 3.8124776400151004,
+      "methods": {
+        "item_wilson": {
+          "coverage": 0.81054,
+          "coverage_mc_95ci": [
+            0.80708133206849,
+            0.8139509545324042
+          ],
+          "mean_width_pp": 10.007166416708184,
+          "decision": "unsupported"
+        },
+        "block_t": {
+          "coverage": 0.945,
+          "coverage_mc_95ci": [
+            0.9429672995998496,
+            0.9469643276861611
+          ],
+          "mean_width_pp": 16.849891545721338,
+          "decision": "supported"
+        }
+      }
+    }
+  },
+  "input_sha256": "ad69e03139cda939b756e2bd0f8dc444dad068589a687ca34edffc4c3d4e6ad3",
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "seconds": 0.465471414005151,
+  "peak_rss_mib": 119.875
+}

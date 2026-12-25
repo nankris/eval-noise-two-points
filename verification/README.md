@@ -1,0 +1,9 @@
+# Numerical verification
+
+`number_audit_2026-10-26.md` inventories the incoming candidate and final candidate, captions, table sources and incoming chart. The incoming and final article drafts are not stored in this repository; set `POST_BEFORE` and `POST_FINAL` to their paths to include them in the audit (without them, the audit covers the table sources, chart labels and recomputed values only). Numeric mismatches: zero. The substantive correction is narrower interpretation of the block interval, documented in the block-count control and issue log.
+
+`reproduce.py` executes both historical saved-data analyses into separate `recomputed_sampling/` and `recomputed_intervals/` directories and asserts equality of all summary fields except runtime and peak RSS. The interval reproduction refuses to overwrite an existing directory. These outputs already exist; preserve them before any fresh reproduction. No historical result is overwritten.
+
+`audit_numbers.py` recomputes the historical binomial-probability CI from fresh correct counts, counts the failed predictions, and independently recomputes all new interval endpoints, coverage CIs and widths from the new raw block counts. It also captures the exact text passed to table2png into the adjacent table-source JSON files. Its final-candidate input is the local publication file, while the incoming candidate is archived here. The ledger lists all numeric occurrences, including repeated values and source matches at displayed precision. Existing summary fields were also reproduced from source predictions, including bootstrap distributions.
+
+Run with `python`, with OMP_NUM_THREADS=2, MKL_NUM_THREADS=2, OPENBLAS_NUM_THREADS=2 and TOKENIZERS_PARALLELISM=false. Each calculation completes in seconds and uses less than 300 MiB on this environment. No new inference is performed. The scientific limit is the saved empirical pool, not the number of resampling draws.
